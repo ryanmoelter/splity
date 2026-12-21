@@ -10,7 +10,7 @@ moshi = "1.15.2"
 okhttp = "5.5.1"
 retrofit = "3.0.0"
 kotest = "6.2.7"
-kotlinter = "5.7.0"
+kotlinter = "5.7.1"
 
 [plugins]
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
